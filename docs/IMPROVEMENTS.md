@@ -10,6 +10,7 @@
 - 2026-11-05: Added a last-updated date (`article:modified_time`) to each article and full Twitter card tags to the blog index, so shared links and search engines get complete, consistent previews.
 - 2026-11-12: Added the share-image description (`og:image:alt`) and language/region (`og:locale`, English – India) to the site-wide social-share tags.
 - 2026-11-26: Added a description (`twitter:image:alt`) for the share image on the blog index and every article, so the preview is accessible on X.
+- 2026-12-10: Added canonical links to the Privacy, Terms and Refunds pages (the homepage and blog already had them), so search engines treat each as the one official address.
 
 ## Suggestions (need the owner's decision, ranked)
 1. Set up Google Search Console and Bing Webmaster Tools, and submit `/sitemap.xml`.

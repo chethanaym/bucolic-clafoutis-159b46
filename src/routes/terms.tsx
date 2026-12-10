@@ -13,6 +13,7 @@ export const Route = createFileRoute('/terms')({
           'The terms on which Modern Psych Therapy provides counselling, therapy and special needs support in Bengaluru.',
       },
     ],
+    links: [{ rel: 'canonical', href: 'https://modernpsychtherapy.com/terms' }],
   }),
 })
 
