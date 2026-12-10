@@ -13,6 +13,7 @@ export const Route = createFileRoute('/refunds')({
           'How to cancel or reschedule an appointment with Modern Psych Therapy, and when a payment is refunded.',
       },
     ],
+    links: [{ rel: 'canonical', href: 'https://modernpsychtherapy.com/refunds' }],
   }),
 })
 
