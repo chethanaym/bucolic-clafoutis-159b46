@@ -8,7 +8,7 @@ holidays, Diwali, new school year), and add new ideas at the bottom.
 - [x] How much sleep children need by age → how-much-sleep-children-need (2026-10-01)
 - [x] A calm bedtime routine for children who resist sleep → bedtime-routine-children-resist-sleep (2026-11-23)
 - [ ] Teenagers and late nights: why teens' body clocks shift
-- [ ] Night-time fears and nightmares: how to reassure a child
+- [x] Night-time fears and nightmares: how to reassure a child → night-time-fears-nightmares-children (2026-12-14)
 
 ## Nutrition
 - [x] Balanced plates for Indian kids: a simple guide (ICMR-NIN) → balanced-plate-indian-kids (2026-10-05)
