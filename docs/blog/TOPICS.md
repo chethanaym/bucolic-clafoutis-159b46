@@ -12,7 +12,7 @@ holidays, Diwali, new school year), and add new ideas at the bottom.
 
 ## Nutrition
 - [x] Balanced plates for Indian kids: a simple guide (ICMR-NIN) → balanced-plate-indian-kids (2026-10-05)
-- [ ] Healthy tiffin ideas that children actually eat
+- [x] Healthy tiffin ideas that children actually eat → healthy-tiffin-ideas-children (2026-12-07)
 - [x] Fussy eating: what is normal and what helps → fussy-eating-children (2026-10-26)
 - [x] Sugar and children: how much is too much → sugar-and-children (2026-11-02)
 - [ ] Water and hydration for kids in hot weather

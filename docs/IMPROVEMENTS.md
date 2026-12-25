@@ -11,6 +11,7 @@
 - 2026-11-12: Added the share-image description (`og:image:alt`) and language/region (`og:locale`, English – India) to the site-wide social-share tags.
 - 2026-11-26: Added a description (`twitter:image:alt`) for the share image on the blog index and every article, so the preview is accessible on X.
 - 2026-12-03: Changed the homepage's Twitter/X card type from `summary_large_image` to `summary`, matching the square logo used as the share image (a large card would crop it) and the blog pages.
+- 2026-12-24: Added the share image's size (`og:image:width`/`height`, 1024×1024) to the site-wide tags, so WhatsApp, Facebook and LinkedIn can render the preview straight away instead of guessing.
 
 ## Suggestions (need the owner's decision, ranked)
 1. Set up Google Search Console and Bing Webmaster Tools, and submit `/sitemap.xml`.
