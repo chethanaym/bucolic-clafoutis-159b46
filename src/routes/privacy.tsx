@@ -13,6 +13,7 @@ export const Route = createFileRoute('/privacy')({
           'What Modern Psych Therapy does with your information, how clinical records are kept, and who else is involved.',
       },
     ],
+    links: [{ rel: 'canonical', href: 'https://modernpsychtherapy.com/privacy' }],
   }),
 })
 
