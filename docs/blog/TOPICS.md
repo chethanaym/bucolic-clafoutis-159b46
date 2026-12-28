@@ -39,7 +39,7 @@ holidays, Diwali, new school year), and add new ideas at the bottom.
 - [ ] Positive discipline without shouting
 - [x] Quality time when you're busy: 10-minute connection ideas → ten-minute-connection-ideas-parents (2026-11-09)
 - [ ] Sibling rivalry: calm ways to respond
-- [ ] Routines that reduce morning chaos
+- [x] Routines that reduce morning chaos → school-morning-routine-children (2026-12-28)
 - [ ] Parent self-care: you can't pour from an empty cup
 - [ ] Grandparents and parenting: staying on the same page
 
