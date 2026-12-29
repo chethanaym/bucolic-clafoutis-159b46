@@ -35,7 +35,7 @@ export const Route = createRootRoute({
       { property: 'og:image:height', content: '1024' },
       { property: 'og:image:alt', content: 'Modern Psych Therapy logo' },
       { property: 'og:locale', content: 'en_IN' },
-      { name: 'twitter:card', content: 'summary_large_image' },
+      { name: 'twitter:card', content: 'summary' },
       { name: 'twitter:title', content: 'Modern Psych Therapy' },
       { name: 'twitter:image', content: 'https://modernpsychtherapy.com/logo-dark-square.png' },
     ],
