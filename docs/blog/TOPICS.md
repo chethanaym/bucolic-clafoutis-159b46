@@ -31,7 +31,7 @@ holidays, Diwali, new school year), and add new ideas at the bottom.
 
 ## Screens, play and activity
 - [x] Screen time guidelines by age (WHO / AAP) → screen-time-guidelines-children (2026-10-12)
-- [ ] Why unstructured play matters
+- [x] Why unstructured play matters → why-unstructured-play-matters (2026-11-30)
 - [ ] Outdoor time and children's mood
 - [x] Physical activity: how much do kids need? → physical-activity-children-need (2026-10-19)
 
